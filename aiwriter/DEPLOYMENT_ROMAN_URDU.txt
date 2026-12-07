@@ -1,0 +1,23 @@
+WRITEFLOW DEPLOYMENT — SIMPLE STEPS
+
+1) ZIP extract karo. Andar aiwriter folder hai.
+2) aiwriter folder ke andar ki tamam files GitHub ki new repository mein upload karo.
+3) Vercel login karo → Add New → Project → apni GitHub repository Import karo.
+4) Deploy se pehle Settings → Environment Variables mein ye add karo:
+   Name: GEMINI_API_KEY
+   Value: Google AI Studio se apni API key paste karo.
+5) Ek aur variable add karo:
+   Name: GEMINI_MODEL
+   Value: gemini-3.5-flash-lite
+6) Save karo aur Vercel par Redeploy karo.
+7) Website URL open karke Rewriter, Grammar, Natural Tone aur Paraphraser test karo.
+
+API KEY KAHAN SE LENI HAI?
+https://aistudio.google.com/app/apikey
+Google account se login karo, Create API Key par click karo. Key sirf Vercel Environment Variables mein paste karni hai. Mujhe ya GitHub ke public code mein mat bhejna.
+
+IMPORTANT:
+- API free tier ki limits hoti hain; unlimited free AI ka wada nahi kiya ja sakta.
+- Optional Upstash rate limiting baad mein setup kar sakte ho.
+- Agar Contact page par email show karna hai to mujhe apna public contact email batana; abhi fake email hata di gayi hai.
+- Deployment ke baad Vercel URL mujhe bhej dena. Main public website check karne mein madad karunga.

@@ -1,0 +1,1 @@
+(function(){var c=document.querySelector('link[rel="canonical"]');if(c)c.href=location.origin+location.pathname;var y=document.getElementById("year");if(y)y.textContent=new Date().getFullYear();})();
